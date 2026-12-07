@@ -1,0 +1,7 @@
+{
+  "package": "stardew-valley-trainer",
+  "target": "Stardew Valley",
+  "version": "v1.1.2",
+  "arch": "x86_64",
+  "salt": "aad766"
+}
